@@ -22,5 +22,3 @@
 ### ****Contributing to P****
 [**P Compiler Architecture**](https://github.com/p-org/P/wiki/P-Compiler)
 
-[**Running P Regressions**](https://github.com/p-org/P/wiki/Running-P-Regressions)
-
