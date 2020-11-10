@@ -5,6 +5,8 @@
 
 - [**Build P on Ubuntu and MacOS**](https://github.com/p-org/P/wiki/Build-P-on-Ubuntu-and-MacOS)
 
+- [**Build P from source**](https://github.com/p-org/P/wiki/Build-P-from-source)
+
 ## Compiling and Systematically Testing P programs
 - [**Two Phase Commit Protocol in P**](https://github.com/p-org/P/wiki/Two-Phase-Commit-Protocol-in-P)
 
