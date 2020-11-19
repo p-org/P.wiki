@@ -29,7 +29,7 @@ Open a terminal prompt and navigate to the `P` directory you cloned from GitHub.
 
 ```shell script
 cd <P-Folder>/Bld/
-./build-compiler.sh
+./build.sh
 cd ..
 ```
 
