@@ -1,3 +1,7 @@
+
+
+
+
 ## Tool Dependencies
 
 Please install these dependencies yourself.
@@ -7,30 +11,9 @@ Please install these dependencies yourself.
 
 ## Getting the Bits
 ```Powershell
-# This will create a directory 'P' in the current working directory
-git clone "https://github.com/p-org/P.git"
-```
-
-In the rest of this section, we assume <P-Folder> represents the path to the folder where you cloned P.
-## Building the Compiler
-
-Open a PowerShell prompt and navigate to the P directory you cloned from GitHub. To build the P compiler, run:
-
-```Powershell
-cd <P-Folder>/Bld
-./build-compiler.ps1
-```
-
-This will place the compiler at the path .\Bld\Drops\Release\Binaries\win-x64\Pc.exe
-### [Optional] Adding P compiler and model checker alias to PowerShell profile
-
-We recommend that you add the following two alias to the powershell profile so that you can invoke the P compiler (pc) and P model checker (pmc) from the commandline.
-
-Add the following two lines to the Microsoft.PowerShell_profile normally found in D:\Users\<username>\Documents\WindowsPowerShell
-
-```Powershell
-New-Item alias:pc -Value <P-Folder>\Bld\Drops\Release\Binaries\win-x64\Pc.exe
-function pmc { dotnet C:\Users\<username>\.nuget\packages\microsoft.coyote\1.0.5\lib\netcoreapp3.1\coyote.dll test $args}
+dotnet tool install --global P --version 1.0.5
+# To be able to refer to the command pc from current session
+export PATH="$PATH:$HOME/.dotnet/tools"
 ```
 
 -----
