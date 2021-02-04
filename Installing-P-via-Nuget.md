@@ -22,7 +22,7 @@ cd <P-Folder>/Bld
 ```
 
 This will place the compiler at the path .\Bld\Drops\Release\Binaries\win-x64\Pc.exe
-# [Optional] Adding P compiler and model checker alias to PowerShell profile
+### [Optional] Adding P compiler and model checker alias to PowerShell profile
 
 We recommend that you add the following two alias to the powershell profile so that you can invoke the P compiler (pc) and P model checker (pmc) from the commandline.
 
