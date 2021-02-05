@@ -1,7 +1,4 @@
 
-
-
-
 ## Tool Dependencies
 
 Please install these dependencies yourself.
@@ -41,6 +38,7 @@ Add the following line to the `~/.bash_profile`.
 
 ```shell script
 alias pmc='dotnet $HOME/.dotnet/tools/microsoft.coyote/1.0.5/lib/netcoreapp3.1/coyote.dll test'
+```
 
 -----
 - On running `pc`, you should see:
