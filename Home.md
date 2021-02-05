@@ -1,9 +1,7 @@
 # Getting Started
 
-## Building P 
-- [**Build P on Windows**](https://github.com/p-org/P/wiki/Build-P-on-Windows)
-
-- [**Build P on Ubuntu and MacOS**](https://github.com/p-org/P/wiki/Build-P-on-Ubuntu-and-MacOS)
+## Getting P 
+- [**Install P via Nuget**](https://github.com/p-org/P/wiki/Installing-P-via-Nuget)
 
 - [**Build P from source**](https://github.com/p-org/P/wiki/Build-P-from-source)
 
