@@ -7,14 +7,40 @@
 Please install these dependencies yourself.
 
 1. [Microsoft .NET Core SDK (3.1)](https://dotnet.microsoft.com/download/dotnet-core/3.1)
-2. Windows 10 SDK version 10.0.15063.0
+2. 
+- Windows: Windows 10 SDK version 10.0.15063.0
+- MacOS or Linux: A recent Java JRE (to run the [ANTLR](https://www.antlr.org/) parser generator)
 
-## Getting the Bits
+   On Ubuntu this can be installed via apt: `sudo apt-get install default-jre`
+
+   On MacOS an installer can be downloaded from the [official Java downloads page](https://java.com/en/download/manual.jsp)
+
+   Successful installation can be verified with `java -version`.
+
+## Installing P
 ```Powershell
-dotnet tool install --global P --version 1.0.5
-# To be able to refer to the command pc from current session
-export PATH="$PATH:$HOME/.dotnet/tools"
+dotnet tool install --global P
+dotnet tool install --global Microsoft.Coyote.CLI --version 1.0.5
 ```
+
+### [Optional] Adding P model checker alias to PowerShell profile on Windows
+
+We recommend that you add the following alias to the powershell profile so that you can invoke the P model checker (`pmc`) from the commandline.
+
+Add the following line to the `Microsoft.PowerShell_profile` normally found in `D:\Users\<username>\Documents\WindowsPowerShell`
+
+```shell script
+function pmc { dotnet %USERPROFILE%\.dotnet\tools\microsoft.coyote\1.0.5\lib\netcoreapp3.1\coyote.dll test $args}
+```
+
+### [Optional] Adding P model checker alias to bash profile on MacOS/Linux
+
+We recommend that you add the following alias to the bash profile (`~/.bash_profile`) so that you can invoke the P model checker (`pmc`) from the commandline.
+
+Add the following line to the `~/.bash_profile`.
+
+```shell script
+alias pmc='dotnet $HOME/.dotnet/tools/microsoft.coyote/1.0.5/lib/netcoreapp3.1/coyote.dll test'
 
 -----
 - On running `pc`, you should see:
