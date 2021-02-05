@@ -1,8 +1,8 @@
 ### ****Getting Started****
 
-[**Build P on Windows**](https://github.com/p-org/P/wiki/Build-P-on-Windows)
+[**Install P via Nuget**](https://github.com/p-org/P/wiki/Installing-P-via-Nuget)
 
-[**Build P on Ubuntu and MacOS**](https://github.com/p-org/P/wiki/Build-P-on-Ubuntu-and-MacOS)
+[**Build P from source**](https://github.com/p-org/P/wiki/Build-P-from-source)
 
 [**Compiling P Programs**](https://github.com/p-org/P/wiki/Compiling-P-Programs)
 
