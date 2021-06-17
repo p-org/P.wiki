@@ -19,6 +19,3 @@
 [**FailureDetector program**](https://github.com/p-org/P/wiki/FailureDetector-program)
 
 
-### ****Contributing to P****
-[**P Compiler Architecture**](https://github.com/p-org/P/wiki/P-Compiler)
-
